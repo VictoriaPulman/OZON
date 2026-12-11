@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#005BFF">
+  <meta name="description" content="Кейс: юнит-экономика и маркетинг селлера Ozon — интерактивный аналитический дашборд в портфолио Виктории Пульман.">
+  <title>Кейс: Юнит-экономика и маркетинг селлера</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scene" id="scene" aria-hidden="true">
+    <div class="sphere-layer sphere-layer--far" id="spheres-far"></div>
+    <div class="sphere-layer sphere-layer--mid" id="spheres-mid"></div>
+    <div class="sphere-layer sphere-layer--near" id="spheres-near"></div>
+  </div>
+
+  <div class="page">
+    <header class="site-header">
+      <a class="site-link" href="https://pulmanvictoria.ru">Вернуться на сайт</a>
+    </header>
+
+    <main class="main">
+      <div class="dashboard-shell">
+        <div class="dashboard">
+          <!--
+            Заготовка для встраивания:
+            <iframe frameborder="0" src="https://datalens.yandex/aqmmgj5914det?_embedded=1&_no_controls=1" width="100%" height="1150px"></iframe>
+          -->
+          <iframe
+            frameborder="0"
+            src="https://datalens.yandex/aqmmgj5914det?_embedded=1&_no_controls=1"
+            width="100%"
+            height="1150px"
+            title="Аналитический дашборд кейса юнит-экономики и маркетинга селлера"
+          ></iframe>
+        </div>
+
+        <div class="front-orbs" id="front-orbs" aria-hidden="true"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span class="credit">Виктория Пульман • 2026</span>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
